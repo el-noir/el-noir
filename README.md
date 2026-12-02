@@ -92,14 +92,8 @@ Want the real work? Come find me: &nbsp; </b> <a href="https://www.linkedin.com/
 ![GitHub Profile Stats](https://kgnio-profile-card.vercel.app/api/card?user=el-noir&theme=pine-tree)
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://el-noir3.vercel.app/api?username=el-noir&show_icons=true&include_all_commits=true&show=prs_merged%2Cprs_merged_percentage&hide=issues&number_format=long&line_height=27&rank_icon=grade&cache_seconds=21600&bg_color=30%2C0D1117%2C161B22&title_color=7EE2A8&text_color=C9D1D9&icon_color=3FB950&ring_color=3FB950&border_color=30363D&border_radius=16">
-    <img height="190" alt="Mudasir Shah's GitHub stats" src="https://el-noir3.vercel.app/api?username=el-noir&show_icons=true&include_all_commits=true&show=prs_merged,prs_merged_percentage&hide=issues&number_format=long&line_height=27&rank_icon=grade&cache_seconds=21600&bg_color=30,FBF8F3,EFE6D6&title_color=1F5F3A&text_color=3B3A36&icon_color=1F8A4C&ring_color=1F8A4C&border_color=C3A382&border_radius=16">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://el-noir3.vercel.app/api/top-langs/?username=el-noir&layout=donut&langs_count=5&hide=jupyter%20notebook%2Chtml%2Ccss&cache_seconds=21600&bg_color=30%2C0D1117%2C161B22&title_color=7EE2A8&text_color=C9D1D9&icon_color=3FB950&ring_color=3FB950&border_color=30363D&border_radius=16">
-    <img height="190" alt="Most used languages" src="https://el-noir3.vercel.app/api/top-langs/?username=el-noir&layout=donut&langs_count=5&hide=jupyter%20notebook,html,css&cache_seconds=21600&bg_color=30,FBF8F3,EFE6D6&title_color=1F5F3A&text_color=3B3A36&icon_color=1F8A4C&ring_color=1F8A4C&border_color=C3A382&border_radius=16">
-  </picture>
+  <img height="200" alt="Mudasir Shah's GitHub stats" src="https://el-noir3.vercel.app/api?username=el-noir&show_icons=true&include_all_commits=true&show=prs_merged,prs_merged_percentage&hide=issues&number_format=long&line_height=27&rank_icon=grade&card_style=pine&border_radius=22&card_width=495">
+  <img height="200" alt="Most used languages" src="https://el-noir3.vercel.app/api/top-langs/?username=el-noir&layout=donut&langs_count=5&hide=jupyter%20notebook,html,css&exclude_repo=NIDS&card_style=pine&border_radius=22">
 </p>
 
 <!--
