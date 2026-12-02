@@ -77,7 +77,6 @@
 <!--
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1f3a5f,100:0d1117&height=100§ion=footer)
 
-<!--
 ![](https://github-readme-stats.shion.dev/api?username=el-noir&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
 -->
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1f3a5f,100:0d1117&height=100§ion=footer)
@@ -91,6 +90,9 @@ I ship code for money. Nights are for either... depends who's asking.
 Want the real work? Come find me: &nbsp; </b> <a href="https://www.linkedin.com/in/mudasir-shah43/" target="_blank">linkedin.com/in/mudasir-shah43</a>
 
 ![GitHub Profile Stats](https://kgnio-profile-card.vercel.app/api/card?user=el-noir&theme=pine-tree)
+
+![GitHub Stats](https://el-noir3.vercel.app/api?username=el-noir&show_icons=true&include_all_commits=true&theme=onedark)
+
 <!--
 
   <img
@@ -98,7 +100,6 @@ Want the real work? Come find me: &nbsp; </b> <a href="https://www.linkedin.com/
     alt="CI/CD pipeline animation: checkout, install, test, build and deploy completing in turn, ending with three live endpoints"
     width="880"
   />
-<!--
 <img src="https://media.giphy.com/media/3oEjHWpiVIOGXT5l9m/giphy.gif" width="300">
 -->
 <!--
@@ -109,7 +110,6 @@ Want the real work? Come find me: &nbsp; </b> <a href="https://www.linkedin.com/
 </picture>
 
 
-<!--
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mudasir-shah-1b6400279) 
 [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@mudasirshah9777) 
 
@@ -119,10 +119,10 @@ Want the real work? Come find me: &nbsp; </b> <a href="https://www.linkedin.com/
 
 <div>
   <img width="440px" src="https://el-noir3.vercel.app/api?username=el-noir&show_icons=true&theme=onedark&cache_seconds=1800">
-  <!-- <img width="440px" src="https://el-noir3.vercel.app/api?username=el-noir\&include_all_commits=true"> 
+  <img width="440px" src="https://el-noir3.vercel.app/api?username=el-noir\&include_all_commits=true"> 
 <img width="440px" src="https://github-readme-stats.vercel.app/api?username=el-noir&show_icons=true&theme=onedark">
 
-<!-- ![Mudasir's GitHub Stats](https://el-noir2-ch66z2iy4-mudasirshah434s-projects.vercel.app/api?username=mudasirshah&show_icons=true) 
+![Mudasir's GitHub Stats](https://el-noir2-ch66z2iy4-mudasirshah434s-projects.vercel.app/api?username=mudasirshah&show_icons=true) 
   
   <img width="440px" src="https://github-readme-activity-graph.vercel.app/graph?username=el-noir&theme=github&area=true&hide_border=true&custom_title=GitHub%20Activity%20Graph">
   
