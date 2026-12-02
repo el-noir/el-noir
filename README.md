@@ -91,7 +91,7 @@ Want the real work? Come find me: &nbsp; </b> <a href="https://www.linkedin.com/
 
 ![GitHub Profile Stats](https://kgnio-profile-card.vercel.app/api/card?user=el-noir&theme=pine-tree)
 
-![GitHub Stats](https://el-noir3.vercel.app/api?username=el-noir&show_icons=true&include_all_commits=true&theme=onedark)
+![GitHub Stats](https://el-noir3.vercel.app/api?username=el-noir&show_icons=true&include_all_commits=true&theme=onedark&cache_seconds=14400)
 
 <!--
 
