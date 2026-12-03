@@ -89,6 +89,10 @@ I ship code for money. Nights are for either... depends who's asking.
 
 Want the real work? Come find me: &nbsp; </b> <a href="https://www.linkedin.com/in/mudasir-shah43/" target="_blank">linkedin.com/in/mudasir-shah43</a>
 
+Email: s.mudasir@proton.me
+
+Work Mail: s.mudassir@shellvoide.com
+
 ![GitHub Profile Stats](https://el-noir3.vercel.app/api/profile-card?username=el-noir)
 
 <p align="center">
