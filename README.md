@@ -89,7 +89,7 @@ I ship code for money. Nights are for either... depends who's asking.
 
 Want the real work? Come find me: &nbsp; </b> <a href="https://www.linkedin.com/in/mudasir-shah43/" target="_blank">linkedin.com/in/mudasir-shah43</a>
 
-![GitHub Profile Stats](https://kgnio-profile-card.vercel.app/api/card?user=el-noir&theme=pine-tree)
+![GitHub Profile Stats](https://el-noir3.vercel.app/api/profile-card?username=el-noir)
 
 <p align="center">
   <img height="200" alt="Mudasir Shah's GitHub stats" src="https://el-noir3.vercel.app/api?username=el-noir&show_icons=true&include_all_commits=true&show=prs_merged,prs_merged_percentage&hide=issues&number_format=long&line_height=27&rank_icon=grade&card_style=pine&border_radius=22&card_width=495">
