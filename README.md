@@ -83,15 +83,17 @@
 
 ### Hi,
 
-You won't find a repo here worth checking.
+The stars were out that night. They saw everything. None of them would talk.
 
-I ship code for money. Nights are for either... depends who's asking.
+I build full-stack and AI products and when one turns up dead, I find out who did it. Sometimes it was me, those files are sealed.
 
-Want the real work? Come find me: &nbsp; </b> <a href="https://www.linkedin.com/in/mudasir-shah43/" target="_blank">linkedin.com/in/mudasir-shah43</a>
+There are some repos here that I've never seen before in my life.
 
-Email: s.mudasir@proton.me
+Got a case? Come alone. Bring logs: [linkedin.com/in/mudasir-shah43](https://www.linkedin.com/in/mudasir-shah43)
 
-Work Mail: s.mudassir@shellvoide.com
+**Off the record:** s.mudasir@proton.me
+
+**On the record:** s.mudassir@shellvoide.com
 
 ![GitHub Profile Stats](https://el-noir3.vercel.app/api/profile-card?username=el-noir)
 
